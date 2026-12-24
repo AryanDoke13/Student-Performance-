@@ -43,7 +43,6 @@ The project helps users understand student-related data, identify performance pa
 - Improving data interpretation and analytical skills.
 
 ## 👨‍💻 Author
-
 Engineering Student | Software & Hardware Projects | Data Analytics Enthusiast
 
 - GitHub: https://github.com/AryanDoke13
