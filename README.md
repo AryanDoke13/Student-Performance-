@@ -44,13 +44,9 @@ The project helps users understand student-related data, identify performance pa
 
 ## 👨‍💻 Author
 
-**Aryan Doke**
-
 Engineering Student | Software & Hardware Projects | Data Analytics Enthusiast
 
 - GitHub: https://github.com/AryanDoke13
 - Project: https://github.com/AryanDoke13/Student-Performance-
-
----
 
 ⭐ If you find this project useful, consider giving the repository a star!
